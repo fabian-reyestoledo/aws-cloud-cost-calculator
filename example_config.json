@@ -1,0 +1,47 @@
+{
+  "project_name": "Production Web Stack",
+  "region": "us-east-1",
+  "hours_per_month": 730,
+  "monthly_budget": 400,
+  "workloads": [
+    {
+      "name": "web frontend",
+      "instance_type": "t3.small",
+      "count": 3,
+      "operating_system": "linux",
+      "purchase_option": "ondemand"
+    },
+    {
+      "name": "app servers",
+      "instance_type": "m6i.large",
+      "count": 2,
+      "operating_system": "linux",
+      "purchase_option": "reserved-3y"
+    },
+    {
+      "name": "analytics",
+      "instance_type": "m5.xlarge",
+      "count": 1,
+      "operating_system": "linux",
+      "purchase_option": "spot"
+    }
+  ],
+  "ebs_volumes": [
+    { "type": "gp3", "gb": 40 },
+    { "type": "gp3", "gb": 200, "iops": 6000 },
+    { "type": "io1", "gb": 100, "iops": 1000 }
+  ],
+  "s3_gb": 250,
+  "load_balancers": [
+    { "type": "alb", "count": 1, "lcus": 1 }
+  ],
+  "lambda_functions": [
+    {
+      "name": "api-handler",
+      "requests_per_month": 2000000,
+      "memory_gb": 1,
+      "avg_duration_s": 0.2
+    }
+  ],
+  "data_transfer_out_gb": 200
+}

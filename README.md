@@ -1,5 +1,8 @@
 # AWS Cloud Cost Calculator
 
+[![CI](https://github.com/fabian-reyestoledo/aws-cloud-cost-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/fabian-reyestoledo/aws-cloud-cost-calculator/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A Python command-line estimator for monthly AWS infrastructure costs. EC2
 compute is priced with **live data from [instances.vantage.sh](https://instances.vantage.sh/)**
 — the full public dataset of 1,400+ EC2 instance types with per-region,
@@ -170,6 +173,8 @@ budget. Press Enter to take the shown default, or answer ahead of a question
 python cost_calculator.py --interactive
 # or: python architect.py
 ```
+
+<img src="assets/demo.svg" alt="Interactive demo of the conversational wizard" width="620">
 
 ```text
 [1/8] COMPUTE — which EC2 instances are you running?

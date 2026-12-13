@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1160" viewBox="0 0 980 1160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+<rect x="2" y="2" width="976" height="1156" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="2" y="2" width="976" height="34" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="2" y="20" width="976" height="16" fill="#161b22"/>
+<circle cx="22" cy="19" r="5" fill="#ff5f56"/>
+<circle cx="38" cy="19" r="5" fill="#ffbd2e"/>
+<circle cx="54" cy="19" r="5" fill="#27c93f"/>
+<text x="490.0" y="23" text-anchor="middle" fill="#8b949e" font-size="11">fabian-reyestoledo — aws-cloud-cost-calculator — zsh</text>
+<text x="26" y="58" fill="#79c0ff" font-weight="bold">$ </text>
+<text x="40.15" y="58" fill="#e6edf3" font-weight="bold None">uv run aws-cloud-cost-calculator --interactive</text>
+<text x="26" y="80" fill="#e6edf3" font-weight="normal"> </text>
+<text x="26" y="102" fill="#e6edf3" font-weight="bold">AWS Architecture Cost Chat  🏗️ — step-by-step AWS cost estimator</text>
+<text x="26" y="124" fill="#8b949e" font-weight="normal">Tell me what you want to run; press Enter to take the [default].</text>
+<text x="26" y="146" fill="#e6edf3" font-weight="normal"> </text>
+<text x="26" y="168" fill="#f0883e" font-weight="bold">[1/8] COMPUTE — which EC2 instances are you running?</text>
+<text x="26" y="190" fill="#79c0ff" font-weight="bold">  &gt; What type of instance? </text>
+<text x="217.025" y="190" fill="#7ee787" font-weight="bold">3 t3.small web servers + 1 r6g.large database</text>
+<text x="26" y="212" fill="#3fb950" font-weight="normal">  ✓ 3 x t3.small (linux, on-demand)   ≈ $45.55/mo</text>
+<text x="26" y="234" fill="#3fb950" font-weight="normal">  ✓ 1 x r6g.large (linux, on-demand)  ≈ $73.58/mo</text>
+<text x="26" y="256" fill="#79c0ff" font-weight="bold">  &gt; Add another instance group? </text>
+<text x="252.4" y="256" fill="#7ee787" font-weight="bold">no</text>
+<text x="26" y="278" fill="#f0883e" font-weight="bold">[2/8] REGION</text>
+<text x="26" y="300" fill="#79c0ff" font-weight="bold">  &gt; Which region? </text>
+<text x="153.35000000000002" y="300" fill="#7ee787" font-weight="bold">us-west-2</text>
+<text x="26" y="322" fill="#3fb950" font-weight="normal">  ✓ Region: us-west-2</text>
+<text x="26" y="344" fill="#f0883e" font-weight="bold">[3/8] STORAGE — EBS volumes</text>
+<text x="26" y="366" fill="#79c0ff" font-weight="bold">  &gt; How much EBS storage? </text>
+<text x="209.95000000000002" y="366" fill="#7ee787" font-weight="bold">200 GB gp3</text>
+<text x="26" y="388" fill="#3fb950" font-weight="normal">  ✓ EBS gp3 200 GB</text>
+<text x="26" y="410" fill="#f0883e" font-weight="bold">[4/8] STORAGE — S3 buckets</text>
+<text x="26" y="432" fill="#79c0ff" font-weight="bold">  &gt; Any S3 bucket storage? </text>
+<text x="217.025" y="432" fill="#7ee787" font-weight="bold">100 GB</text>
+<text x="26" y="454" fill="#3fb950" font-weight="normal">  ✓ S3 100 GB</text>
+<text x="26" y="476" fill="#f0883e" font-weight="bold">[5/8] LOAD BALANCER</text>
+<text x="26" y="498" fill="#79c0ff" font-weight="bold">  &gt; Do you want a load balancer? </text>
+<text x="259.475" y="498" fill="#7ee787" font-weight="bold">1 ALB</text>
+<text x="26" y="520" fill="#3fb950" font-weight="normal">  ✓ Load balancer: 1 x ALB</text>
+<text x="26" y="542" fill="#f0883e" font-weight="bold">[6/8] SERVERLESS — Lambda functions</text>
+<text x="26" y="564" fill="#79c0ff" font-weight="bold">  &gt; Lambda functions? </text>
+<text x="181.65" y="564" fill="#7ee787" font-weight="bold">1 lambda with 500k requests</text>
+<text x="26" y="586" fill="#3fb950" font-weight="normal">  ✓ 1 Lambda function(s) @ 0.5M req/mo</text>
+<text x="26" y="608" fill="#f0883e" font-weight="bold">[7/8] DATA TRANSFER</text>
+<text x="26" y="630" fill="#79c0ff" font-weight="bold">  &gt; How much outbound data transfer? </text>
+<text x="287.77500000000003" y="630" fill="#7ee787" font-weight="bold">50 GB</text>
+<text x="26" y="652" fill="#3fb950" font-weight="normal">  ✓ Data transfer 50 GB out</text>
+<text x="26" y="674" fill="#f0883e" font-weight="bold">[8/8] BUDGET</text>
+<text x="26" y="696" fill="#79c0ff" font-weight="bold">  &gt; Set a monthly budget? </text>
+<text x="209.95000000000002" y="696" fill="#7ee787" font-weight="bold">$400</text>
+<text x="26" y="718" fill="#3fb950" font-weight="normal">  ✓ Budget: $400/month</text>
+<text x="26" y="740" fill="#e6edf3" font-weight="normal"> </text>
+<text x="26" y="762" fill="#79c0ff" font-weight="bold">  Anything else to add or adjust? </text>
+<text x="266.55" y="762" fill="#7ee787" font-weight="bold">estimate</text>
+<text x="26" y="784" fill="#e6edf3" font-weight="normal"> </text>
+<text x="26" y="806" fill="#30363d" font-weight="normal">==============================================================================</text>
+<text x="26" y="828" fill="#e6edf3" font-weight="bold">  ARCHITECTURE RECAP — Region: us-west-2 · Hours: 730 · Budget: $400</text>
+<text x="26" y="850" fill="#30363d" font-weight="normal">==============================================================================</text>
+<text x="26" y="872" fill="#e6edf3" font-weight="normal">  Amazon EC2     t3.small x 3 (linux, On-Demand)              $45.55</text>
+<text x="26" y="894" fill="#e6edf3" font-weight="normal">  Amazon EC2     r6g.large x 1 (linux, On-Demand)             $73.58</text>
+<text x="26" y="916" fill="#e6edf3" font-weight="normal">  Amazon EBS     gp3 200 GB                                   $16.00</text>
+<text x="26" y="938" fill="#e6edf3" font-weight="normal">  Amazon S3      100 GB-month standard storage                 $2.30</text>
+<text x="26" y="960" fill="#e6edf3" font-weight="normal">  Load Balancer  ALB x 1                                       $16.43</text>
+<text x="26" y="982" fill="#e6edf3" font-weight="normal">  AWS Lambda     lambda-1 · 0.5M req, 1 GB × 0.2s              $1.77</text>
+<text x="26" y="1004" fill="#e6edf3" font-weight="normal">  Data Transfer  50 GB out                                     $4.50</text>
+<text x="26" y="1026" fill="#30363d" font-weight="normal">------------------------------------------------------------------------------</text>
+<text x="26" y="1048" fill="#7ee787" font-weight="bold">  MONTHLY ESTIMATE: $160.13   ANNUAL: $1,921.53</text>
+<text x="26" y="1070" fill="#7ee787" font-weight="bold">  BUDGET STATUS: WITHIN BUDGET</text>
+<text x="26" y="1092" fill="#30363d" font-weight="normal">==============================================================================</text>
+<text x="26" y="1114" fill="#e6edf3" font-weight="normal"> </text>
+</svg>

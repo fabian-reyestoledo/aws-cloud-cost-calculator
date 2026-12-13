@@ -40,6 +40,8 @@ aws-cloud-cost-calculator/
 ├── cost_calculator.py          # CLI estimator (estimate / search / regions)
 ├── architect.py                # conversational architecture session
 ├── fetch_vantage_data.py       # downloads & compacts the Vantage dataset
+├── get_ec2_price.py            # single price via the AWS Price List API (boto3)
+├── get_ec2_price_from_json.py  # single price via the public AWS price CSV
 ├── pricing.json                # EBS / S3 / data-transfer rates (samples)
 ├── example_config.json         # example multi-workload workload
 ├── data/vantage_cache.json.gz  # generated cache (gitignored, created on fetch)
@@ -210,9 +212,29 @@ python cost_calculator.py --regions
    reserved/Savings-Plan effective hourly rates, and gzip-compresses the result.
 2. **Lookup** — `cost_calculator.py` reads the cache and resolves the rate for
    each workload's instance, region, OS, and purchase option.
-3. **Estimate** — EC2 cost = rate × count × hours/month; EBS, S3, and data
-   transfer are added from `pricing.json`; annual estimate = monthly × 12.
+3. **Estimate** — EC2 cost = rate × count × hours/month; EBS, S3, load
+   balancers, Lambda, and data transfer are added from `pricing.json`;
+   annual estimate = monthly × 12.
 4. **Report** — printed breakdown, budget status, and `cost_report.csv`.
+
+## Alternative pricing fetchers
+
+The estimator is driven by the instances.vantage.sh cache, but the repo also
+includes two small scripts for looking up a single on-demand price straight
+from AWS. Both fetch the same published price this calculator would use for
+`t3.micro` in `us-east-1` ($0.0104/hr).
+
+| Script | Data source | Credentials | Typical use |
+| --- | --- | --- | --- |
+| `get_ec2_price.py` | AWS Price List API (`pricing:GetProducts`, boto3) | Yes (AWS account) | Scripted price checks from an authorized account |
+| `get_ec2_price_from_json.py` | Official AWS price list CSV (public) | No | Anyone — great fallback without an AWS account |
+
+```bash
+uv run python get_ec2_price.py --instance-type t3.micro --region us-east-1
+uv run python get_ec2_price_from_json.py --instance-type t3.micro --region us-east-1
+```
+
+Run without flags and either script prompts interactively.
 
 ## Tests
 
